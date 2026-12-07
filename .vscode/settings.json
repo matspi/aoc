@@ -1,0 +1,7 @@
+{
+  "terminal.integrated.env.osx": {
+    "PATH": "node_modules/.bin/aoc:${env:PATH}"
+  },
+  "python.terminal.useEnvFile": true,
+  "editor.tabSize": 4
+}
