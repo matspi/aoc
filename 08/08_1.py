@@ -3,7 +3,6 @@ with open("input_08.txt", "r") as f:
     start = int(f.readline().replace("Password start: ", "").strip())
     length = int(f.readline().replace("Password length: ", "").strip())
 
-start += 100000000000000
 
 i = 1
 while len(seed) < start + length:
